@@ -1,0 +1,25 @@
+{
+  "name": "djbar-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "sanity:dev": "cd sanity && npx sanity dev",
+    "sanity:deploy": "cd sanity && npx sanity deploy"
+  },
+  "dependencies": {
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "next-sanity": "^9.0.0",
+    "@sanity/image-url": "^1.0.0",
+    "@portabletext/react": "^3.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/react": "^19.0.0",
+    "@types/node": "^22.0.0"
+  }
+}
